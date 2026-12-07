@@ -59,7 +59,7 @@ def validate(root=ROOT):
 
     sources = (skill / "references" / "sources.md").read_text(encoding="utf-8")
     pins = re.findall(r"github\.com/[^/]+/[^/]+/tree/([0-9a-f]{40})", sources)
-    require(len(set(pins)) == 4, "Expected four pinned reference projects")
+    require(len(set(pins)) == 5, "Expected five pinned reference projects")
 
     notes = root / ".agents" / "notes"
     allowed_states = {"proposed", "implemented", "rejected", "archived"}

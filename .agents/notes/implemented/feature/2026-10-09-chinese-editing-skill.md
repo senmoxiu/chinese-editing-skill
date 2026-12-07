@@ -25,7 +25,7 @@ Status: implemented
 
 ## Verification
 
-- skill-creator 的 quick_validate.py 已通过；本仓库 scripts/validate.py 检查 YAML、相对文件链接、四个固定版本来源和笔记。
+- skill-creator 的 quick_validate.py 已通过；本仓库 scripts/validate.py 检查 YAML、相对文件链接、五个固定版本来源和笔记。
 - tests/test_validate.py 检查正常包，以及引用缺失、引用越界和入口名称错误的拒绝行为。
 - 未进行独立模型行为测评，不报告模型通过率。
 - 本仓库没有 Node.js 工具链，不添加仅为包装校验存在的 package.json；笔记格式校验由上述 Python 入口承担，不能运行 npm run verify-notes。
